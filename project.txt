@@ -12,6 +12,7 @@ The Marking scheme:
 • Time control within 3 mins (2.5 %)
 • English speaking (2.5 %)
 • Logical presentation (2.5 %)
+
 - PPT Report (10%):
 • Idea and problem statement (2%)
 • System design (2%)
