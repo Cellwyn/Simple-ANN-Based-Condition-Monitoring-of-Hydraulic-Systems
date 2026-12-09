@@ -30,7 +30,7 @@ Hydraulic_Condition_Monitoring/
 ├── README.md
 │
 ├── data/
-│   ├── raw/
+│   ├── condition+monitoring+of+hydraulic+systems/
 │   │   ├── PS1.txt - PS6.txt
 │   │   ├── EPS1.txt
 │   │   ├── FS1.txt - FS2.txt
@@ -42,8 +42,7 @@ Hydraulic_Condition_Monitoring/
 │   │   ├── profile.txt
 │   │   └── documentation files
 │   │
-│   └── processed/
-│       └── Hydraulic_RawData.mat
+│   └── Hydraulic_RawData.mat
 │
 ├── models/
 │   ├── Baseline_ANN_Model.mat
