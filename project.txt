@@ -1,0 +1,20 @@
+Based on the 5 tutorials (or other platform that you are familiar) for 5 AI algorithms to develop a project of one selected algorithm for automation application. The report should be in ppt format. Content of Report PPT should include the following (as an example):
+• Background and Existing Problem 
+• Literature survey 
+• Idea of solution and System Design 
+• Theory and Methodology 
+• Results and Performance 
+• Conclusion with demo video links and ppt links
+
+The Marking scheme:
+- Demo Presentation for youtube link and put in the last page of PPT report (10%) 
+• Presentation skill (2.5%)
+• Time control within 3 mins (2.5 %)
+• English speaking (2.5 %)
+• Logical presentation (2.5 %)
+- PPT Report (10%):
+• Idea and problem statement (2%)
+• System design (2%)
+• Technical element (2%)
+• Core Impact of the project (2%)
+Result and Demo (link of video, link of code or file or code) (2% )
