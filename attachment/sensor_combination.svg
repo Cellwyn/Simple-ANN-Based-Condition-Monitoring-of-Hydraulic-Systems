@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="365" viewBox="0 0 1000 365">
+  <!-- 1. 修改背景色为白色，边框改为浅灰 -->
+  <rect x="1" y="1" width="998" height="363" rx="16" fill="#FFFFFF" stroke="#E5E7EB"/>
+
+  <!-- Model 1 -->
+  <!-- 2. 修改标题文字颜色为深色 #1F2937 -->
+  <text x="20" y="34" fill="#1F2937" font-size="19" font-weight="600">Model 1 — Temperature</text>
+  <!-- 3. 修改 Tag 为浅色底+深色字 -->
+  <rect x="885" y="15" width="95" height="24" rx="12" fill="#DCFCE7"/>
+  <text x="932" y="32" fill="#166534" font-size="13" text-anchor="middle">8 Features</text>
+  <g fill="#5880EE">
+    <rect x="20" y="47" width="228" height="16" rx="6"/>
+    <rect x="256" y="47" width="228" height="16" rx="6"/>
+    <rect x="492" y="47" width="228" height="16" rx="6"/>
+    <rect x="728" y="47" width="252" height="16" rx="6"/>
+  </g>
+
+  <!-- Model 2 -->
+  <text x="20" y="100" fill="#1F2937" font-size="19" font-weight="600">Model 2 — Temperature + Flow</text>
+  <rect x="885" y="81" width="95" height="24" rx="12" fill="#DBEAFE"/>
+  <text x="932" y="98" fill="#1E40AF" font-size="13" text-anchor="middle">12 Features</text>
+  <g fill="#5880EE">
+    <rect x="20" y="113" width="151" height="16" rx="5"/>
+    <rect x="179" y="113" width="151" height="16" rx="5"/>
+    <rect x="338" y="113" width="151" height="16" rx="5"/>
+    <rect x="497" y="113" width="151" height="16" rx="5"/>
+  </g>
+  <g fill="#46998D">
+    <rect x="656" y="113" width="151" height="16" rx="5"/>
+    <rect x="815" y="113" width="165" height="16" rx="5"/>
+  </g>
+
+  <!-- Model 3 -->
+  <text x="20" y="166" fill="#1F2937" font-size="19" font-weight="600">Model 3 — Temperature + Flow + Pressure</text>
+  <rect x="885" y="147" width="95" height="24" rx="12" fill="#F3F4F6"/>
+  <text x="932" y="164" fill="#374151" font-size="13" text-anchor="middle">24 Features</text>
+  <g fill="#5880EE">
+    <rect x="20" y="179" width="73" height="16" rx="5"/>
+    <rect x="101" y="179" width="73" height="16" rx="5"/>
+    <rect x="182" y="179" width="73" height="16" rx="5"/>
+    <rect x="263" y="179" width="73" height="16" rx="5"/>
+  </g>
+  <g fill="#46998D">
+    <rect x="344" y="179" width="73" height="16" rx="5"/>
+    <rect x="425" y="179" width="73" height="16" rx="5"/>
+  </g>
+  <g fill="#D1842B">
+    <rect x="506" y="179" width="73" height="16" rx="5"/>
+    <rect x="587" y="179" width="73" height="16" rx="5"/>
+    <rect x="668" y="179" width="73" height="16" rx="5"/>
+    <rect x="749" y="179" width="73" height="16" rx="5"/>
+    <rect x="830" y="179" width="73" height="16" rx="5"/>
+    <rect x="911" y="179" width="69" height="16" rx="5"/>
+  </g>
+
+  <!-- Model 4 -->
+  <text x="20" y="232" fill="#1F2937" font-size="19" font-weight="600">Model 4 — All Physical Sensors</text>
+  <rect x="885" y="213" width="95" height="24" rx="12" fill="#F3F4F6"/>
+  <text x="932" y="230" fill="#374151" font-size="13" text-anchor="middle">28 Features</text>
+  <g fill="#5880EE">
+    <rect x="20" y="245" width="61" height="16" rx="4"/>
+    <rect x="89" y="245" width="61" height="16" rx="4"/>
+    <rect x="158" y="245" width="61" height="16" rx="4"/>
+    <rect x="227" y="245" width="61" height="16" rx="4"/>
+  </g>
+  <g fill="#46998D">
+    <rect x="296" y="245" width="61" height="16" rx="4"/>
+    <rect x="365" y="245" width="61" height="16" rx="4"/>
+  </g>
+  <g fill="#D1842B">
+    <rect x="434" y="245" width="61" height="16" rx="4"/>
+    <rect x="503" y="245" width="61" height="16" rx="4"/>
+    <rect x="572" y="245" width="61" height="16" rx="4"/>
+    <rect x="641" y="245" width="61" height="16" rx="4"/>
+    <rect x="710" y="245" width="61" height="16" rx="4"/>
+    <rect x="779" y="245" width="61" height="16" rx="4"/>
+  </g>
+  <g fill="#9565D5">
+    <rect x="848" y="245" width="61" height="16" rx="4"/>
+    <rect x="917" y="245" width="63" height="16" rx="4"/>
+  </g>
+
+  <!-- Legend -->
+  <!-- 4. 修改图例文字颜色为深灰 -->
+  <rect x="20" y="291" width="15" height="15" rx="3" fill="#5880EE"/>
+  <text x="42" y="304" fill="#4B5563" font-size="14">Temperature</text>
+  <rect x="155" y="291" width="15" height="15" rx="3" fill="#46998D"/>
+  <text x="177" y="304" fill="#4B5563" font-size="14">Flow</text>
+  <rect x="245" y="291" width="15" height="15" rx="3" fill="#D1842B"/>
+  <text x="267" y="304" fill="#4B5563" font-size="14">Pressure</text>
+  <rect x="365" y="291" width="15" height="15" rx="3" fill="#9565D5"/>
+  <text x="387" y="304" fill="#4B5563" font-size="14">Other Physical Sensors</text>
+
+  <!-- 5. 修改底部说明文字颜色 -->
+  <text x="20" y="340" fill="#6B7280" font-size="14">
+    Each sensor contributes 2 statistical features: Mean + Standard Deviation.
+  </text>
+</svg>
