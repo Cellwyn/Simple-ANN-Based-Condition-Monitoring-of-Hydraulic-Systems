@@ -1,2 +1,195 @@
-# Simple-ANN-Based-Condition-Monitoring-of-Hydraulic-Systems
-MAEG5735 26-27 project only used for Computational Intelligence in Automation Engineering learning
+# Hydraulic Condition Monitoring System
+
+## 1. Project Overview
+
+This project develops an Artificial Neural Network (ANN)-based condition monitoring system for hydraulic coolers using experimental sensor data.
+
+The system aims to classify hydraulic cooler conditions into three categories:
+
+- Healthy
+- Degraded
+- Near Failure
+
+A Multi-Layer Perceptron (MLP) neural network is implemented in MATLAB to learn the relationship between temperature-based statistical features and cooler conditions.
+
+An interactive MATLAB GUI is also developed to visualize sensor signals and demonstrate the model's diagnostic capabilities.
+
+## 2. Project Objectives
+
+- Develop an ANN-based hydraulic cooler condition classification model.
+- Extract statistical features from temperature sensor signals.
+- Investigate the influence of different sensor combinations on classification performance.
+- Evaluate model performance under stable and non-stable operating conditions.
+- Implement a MATLAB-based condition monitoring and diagnosis interface.
+
+## 3. Project Structure
+
+```
+Hydraulic_Condition_Monitoring/
+│
+├── README.md
+│
+├── data/
+│   ├── raw/
+│   │   ├── PS1.txt - PS6.txt
+│   │   ├── EPS1.txt
+│   │   ├── FS1.txt - FS2.txt
+│   │   ├── TS1.txt - TS4.txt
+│   │   ├── VS1.txt
+│   │   ├── CE.txt
+│   │   ├── CP.txt
+│   │   ├── SE.txt
+│   │   ├── profile.txt
+│   │   └── documentation files
+│   │
+│   └── processed/
+│       └── Hydraulic_RawData.mat
+│
+├── models/
+│   ├── Baseline_ANN_Model.mat
+│   ├── MultiSensor_ANN_Model.mat
+│   └── Final_ANN_Model.mat
+│
+├── results/
+│   ├── Sensor_Fusion_Results/
+│   ├── Performance_Metrics/
+│   └── Result_Plots/
+│
+├── scripts/
+│   ├── step1_datapreparation.m
+│   ├── step2_modeldevelopment.m
+│   ├── Step03- Step08 MATLAB scripts
+│   └── step9_finaldemo.m
+│
+├── report/
+│   ├── Project_Report.pptx
+│   └── References.md
+│
+└── attachments/
+    ├── figures/
+    ├── gui_screenshots/
+    └── demo_assets/
+```
+
+## 4. Dataset Information
+
+**Dataset:** Condition Monitoring of Hydraulic Systems
+
+**Source:** UCI Machine Learning Repository / ZeMA
+
+Dataset link:
+[https://archive.ics.uci.edu/dataset/447/condition%20monitoring%20of%20hydraulic%20systems](https://archive.ics.uci.edu/dataset/447/condition monitoring of hydraulic systems)
+
+Dataset characteristics:
+
+- 2,205 experimental cycles.
+- 60 seconds per experimental cycle.
+- 17 sensor channels.
+- 14 physical sensors and 3 virtual sensors.
+- Multiple measurements including pressure, flow, temperature, vibration and motor power.
+
+The first column of `profile.txt` provides the hydraulic cooler condition labels:
+
+| Value | Condition    |
+| ----- | ------------ |
+| 100   | Healthy      |
+| 20    | Degraded     |
+| 3     | Near Failure |
+
+## 5. Algorithm and Model Configuration
+
+The selected model is a Multi-Layer Perceptron (MLP) neural network.
+
+**Final Model Architecture:**
+
+- Input layer: 8 statistical features.
+- Hidden layer: 12 neurons.
+- Output layer: 3 condition classes.
+
+**Feature Extraction:**
+
+Four temperature sensors (TS1–TS4) are selected.
+
+Two statistical features are extracted from each sensor:
+
+- Mean
+- Standard Deviation
+
+Therefore, the final ANN input consists of 8 features.
+
+## 6. Experimental Design
+
+Four sensor configurations are investigated:
+
+| Model   | Sensor Configuration          | Features |
+| ------- | ----------------------------- | -------- |
+| Model 1 | Temperature                   | 8        |
+| Model 2 | Temperature + Flow            | 12       |
+| Model 3 | Temperature + Flow + Pressure | 24       |
+| Model 4 | All Physical Sensors          | 28       |
+
+Five repeated training runs are conducted for each configuration to investigate classification performance and variability.
+
+## 7. Software Requirements
+
+- MATLAB R2022b
+- Statistics and Machine Learning Toolbox (for `fitcnet`)
+- MATLAB GUI components used by the demonstration application
+
+## 8. Execution Workflow
+
+Run the MATLAB scripts in the following order:
+
+1. **Step 01 – Data Preparation:** Load and preprocess the original hydraulic dataset.
+2. **Step 02 – Model Development:** Train the baseline ANN model.
+3. **Step 03–04 – Model Evaluation:** Evaluate the initial classification model and its performance.
+4. **Step 05 – Multisensor Analysis:** Compare temperature and temperature-plus-flow configurations.
+5. **Step 06 – Extended Sensor Fusion:** Evaluate four sensor configurations through repeated experiments.
+6. **Step 07 – Final Model:** Train and save the selected Temperature ANN model.
+7. **Step 08–09 – GUI Implementation:** Develop and run the interactive condition monitoring interface.
+
+The scripts should be executed in sequence because later stages depend on files generated by earlier stages.
+
+## 9. Final Model Performance
+
+The selected Temperature ANN model achieved the following test results:
+
+| Metric              | Performance |
+| ------------------- | ----------- |
+| Stable Accuracy     | 100.00%     |
+| Unstable Accuracy   | 97.88%      |
+| Macro F1-Score      | 97.89%      |
+| Near Failure Recall | 99.60%      |
+
+These results are based on the selected final model and the experimental dataset used in this project.
+
+## 10. Application Demonstration
+
+The MATLAB GUI provides the following functions:
+
+- Visualization of four temperature sensor signals.
+- Manual selection and navigation of experimental samples.
+- ANN-based condition prediction.
+- Comparison between predicted conditions and reference labels.
+- Diagnosis history and model performance display.
+
+## 11. Project Limitations
+
+- The model is evaluated using a single public experimental hydraulic dataset.
+- The ANN is trained using stable-condition samples.
+- External industrial validation has not been conducted.
+- The current GUI demonstrates diagnosis using recorded experimental data rather than live industrial sensor acquisition.
+
+## 12. Project Deliverables
+
+- MATLAB source code.
+- Processed experimental dataset.
+- Trained ANN models.
+- Experimental results and performance plots.
+- MATLAB GUI application.
+- PowerPoint technical report.
+- Demonstration video.
+
+**Project Type:** Academic AI Algorithm Application Project
+**Algorithm:** Artificial Neural Network (ANN)
+**Application:** Hydraulic System Condition Monitoring
